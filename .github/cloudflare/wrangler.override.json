@@ -1,0 +1,6 @@
+{
+  "name": "andromeld",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "meld.lucas04.top", "custom_domain": true }]
+}
