@@ -2,5 +2,24 @@
   "name": "andromeld",
   "workers_dev": false,
   "preview_urls": false,
-  "routes": [{ "pattern": "meld.lucas04.top", "custom_domain": true }]
+  "routes": [{ "pattern": "meld.lucas04.top", "custom_domain": true }],
+  "vars": {
+    "TURN_KEY_ID": "02e3a11adff6b750e4fedff89735f107"
+  },
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1,
+    "redact_query_string": true,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1,
+      "invocation_logs": true,
+      "persist": true
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 1,
+      "persist": true
+    }
+  }
 }
